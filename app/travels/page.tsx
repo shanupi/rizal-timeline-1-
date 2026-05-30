@@ -66,9 +66,9 @@ export default function TravelsPage() {
         Spanish rule.
       </p>
 
-      <div className="bg-[#ece5d8] border-l-4 border-[#a67c52] p-6 my-8">
-        <h3 className="font-serif font-bold text-xl mb-3 text-[#2c2416]">Major Works Written During Travels</h3>
-        <ul className="space-y-2 list-disc list-inside">
+      <div className="bg-[#fffff0] border-l-4 border-[#fcd116] p-6 my-8">
+        <h3 className="font-serif font-bold text-xl mb-3 text-[#1a1a1a]">Major Works Written During Travels</h3>
+        <ul className="space-y-2 list-disc list-inside text-[#1a1a1a]">
           <li>
             <strong>Noli Me Tangere</strong> (1887) - Exposed colonial abuses and awakened Filipino consciousness
           </li>

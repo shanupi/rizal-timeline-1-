@@ -61,9 +61,9 @@ export default function EducationPage() {
         Dapitan where he performed successful eye surgeries, including one on his own mother.
       </p>
 
-      <div className="bg-[#ece5d8] border-l-4 border-[#a67c52] p-6 my-8">
-        <h3 className="font-serif font-bold text-xl mb-3 text-[#2c2416]">Academic Achievements</h3>
-        <ul className="space-y-2 list-disc list-inside">
+      <div className="bg-[#ffe6e6] border-l-4 border-[#ce1126] p-6 my-8">
+        <h3 className="font-serif font-bold text-xl mb-3 text-[#ce1126]">Academic Achievements</h3>
+        <ul className="space-y-2 list-disc list-inside text-[#1a1a1a]">
           <li>Graduated with honors from Ateneo Municipal de Manila (1877)</li>
           <li>Licentiate in Medicine, Universidad Central de Madrid (1884)</li>
           <li>Licentiate in Philosophy and Letters, Universidad Central de Madrid (1885)</li>

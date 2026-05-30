@@ -19,10 +19,10 @@ export function Navigation() {
   const pathname = usePathname()
 
   return (
-    <nav className="bg-white border-b border-[#dbd0ba] sticky top-0 z-50 shadow-sm">
+    <nav className="bg-[#003bbf] border-b-4 border-[#ce1126] sticky top-0 z-50 shadow-md">
       <div className="max-w-7xl mx-auto px-4">
         <div className="flex items-center justify-between h-16">
-          <Link href="/" className="text-xl font-serif font-bold text-[#a67c52] hover:text-[#8d6e4c] transition-colors">
+          <Link href="/" className="text-xl font-serif font-bold text-[#fcd116] hover:text-white transition-colors">
             José Rizal
           </Link>
           <div className="hidden md:flex items-center gap-1">
@@ -33,8 +33,8 @@ export function Navigation() {
                 className={cn(
                   "px-3 py-2 rounded-md text-sm font-medium transition-colors",
                   pathname === link.href
-                    ? "bg-[#a67c52] text-white"
-                    : "text-[#5c4d3f] hover:bg-[#ece5d8] hover:text-[#2c2416]",
+                    ? "bg-[#ce1126] text-white"
+                    : "text-white hover:bg-[#0052cc] hover:text-[#fcd116]",
                 )}
               >
                 {link.label}

@@ -77,9 +77,9 @@ export default function DapitanPage() {
         wealth of the Philippines.
       </p>
 
-      <div className="bg-[#ece5d8] border-l-4 border-[#a67c52] p-6 my-8">
-        <h3 className="font-serif font-bold text-xl mb-3 text-[#2c2416]">Accomplishments in Dapitan</h3>
-        <ul className="space-y-2 list-disc list-inside">
+      <div className="bg-[#e6f0ff] border-l-4 border-[#003bbf] p-6 my-8">
+        <h3 className="font-serif font-bold text-xl mb-3 text-[#003bbf]">Accomplishments in Dapitan</h3>
+        <ul className="space-y-2 list-disc list-inside text-[#1a1a1a]">
           <li>Established a school and taught local children</li>
           <li>Practiced medicine and performed successful eye surgeries</li>
           <li>Designed and built a water system for the town</li>

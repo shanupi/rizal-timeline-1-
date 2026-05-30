@@ -23,7 +23,7 @@ export default function ArrestExecutionPage() {
         </p>
       </div>
 
-      <h2 className="text-2xl font-serif font-bold text-[#2c2416] mt-8 mb-4">Arrest and Imprisonment</h2>
+      <h2 className="text-2xl font-serif font-bold text-[#003bbf] mt-8 mb-4">Arrest and Imprisonment</h2>
       <p>
         Despite his non-involvement in the revolution, Spanish authorities implicated Rizal in the uprising. He was
         arrested in August 1896 while en route to Cuba, where he had volunteered to serve as a military doctor. The
@@ -45,7 +45,7 @@ export default function ArrestExecutionPage() {
         </div>
       </div>
 
-      <h2 className="text-2xl font-serif font-bold text-[#2c2416] mt-8 mb-4">The Trial</h2>
+      <h2 className="text-2xl font-serif font-bold text-[#ce1126] mt-8 mb-4">The Trial</h2>
       <p>
         Rizal faced a military trial in December 1896. The proceedings were a sham, with the verdict predetermined. He
         was charged with rebellion, sedition, and conspiracy to overthrow the Spanish government. Despite his eloquent
@@ -59,7 +59,7 @@ export default function ArrestExecutionPage() {
         composure, spending his final days writing letters to his family and friends, and composing his final poem.
       </p>
 
-      <h2 className="text-2xl font-serif font-bold text-[#2c2416] mt-8 mb-4">Mi Último Adiós</h2>
+      <h2 className="text-2xl font-serif font-bold text-[#fcd116] mt-8 mb-4">Mi Último Adiós</h2>
       <p>
         On the eve of his execution, Rizal wrote his most famous poem, "Mi Último Adiós" (My Last Farewell). This
         masterpiece, written in Spanish, expressed his deep love for the Philippines and his willingness to die for his
@@ -68,16 +68,16 @@ export default function ArrestExecutionPage() {
         Filipino students.
       </p>
 
-      <div className="bg-[#ece5d8] border-l-4 border-[#a67c52] p-6 my-8">
-        <p className="font-serif italic text-lg mb-4">
+      <div className="bg-[#ffe6e6] border-l-4 border-[#ce1126] p-6 my-8">
+        <p className="font-serif italic text-lg text-[#ce1126]">
           "Farewell, dear Fatherland, clime of the sun caress'd, Pearl of the Orient seas, our Eden lost! Gladly now I
           go to give thee this faded life's best, And were it brighter, fresher, or more blest, Still would I give it
           thee, nor count the cost."
         </p>
-        <p className="text-sm text-[#7d6b56]">— Opening stanza of Mi Último Adiós</p>
+        <p className="text-sm text-[#ce1126] font-semibold">— Opening stanza of Mi Último Adiós</p>
       </div>
 
-      <h2 className="text-2xl font-serif font-bold text-[#2c2416] mt-8 mb-4">The Execution</h2>
+      <h2 className="text-2xl font-serif font-bold text-[#003bbf] mt-8 mb-4">The Execution</h2>
       <p>
         On the morning of December 30, 1896, at the age of 35, José Rizal was executed by firing squad at Bagumbayan
         Field (now Luneta Park) in Manila. He walked calmly to the execution site, dressed in a black suit. He refused
@@ -98,7 +98,7 @@ export default function ArrestExecutionPage() {
         sky, symbolically refusing to die with his face to the ground like a traitor.
       </p>
 
-      <h2 className="text-2xl font-serif font-bold text-[#2c2416] mt-8 mb-4">Immediate Impact</h2>
+      <h2 className="text-2xl font-serif font-bold text-[#ce1126] mt-8 mb-4">Immediate Impact</h2>
       <p>
         Rizal's execution had the opposite effect of what the Spanish authorities intended. Rather than crushing the
         revolutionary movement, his martyrdom galvanized it. Filipinos who had been hesitant to join the revolution were
@@ -112,12 +112,12 @@ export default function ArrestExecutionPage() {
         independence from Spain, and Rizal's sacrifice would be recognized as a pivotal moment in the nation's history.
       </p>
 
-      <div className="bg-[#ece5d8] border-l-4 border-[#a67c52] p-6 my-8">
-        <p className="font-serif italic text-lg">
+      <div className="bg-[#fffff0] border-l-4 border-[#fcd116] p-6 my-8">
+        <p className="font-serif italic text-lg text-[#1a1a1a]">
           "The death of Rizal was the spark that ignited the flame of revolution. His blood watered the tree of
           Philippine freedom."
         </p>
-        <p className="text-sm text-[#7d6b56] mt-2">— Apolinario Mabini, Philippine revolutionary leader</p>
+        <p className="text-sm text-[#1a1a1a] font-semibold mt-2">— Apolinario Mabini, Philippine revolutionary leader</p>
       </div>
     </PageLayout>
   )

@@ -9,9 +9,7 @@ export default function EarlyLifePage() {
       imageAlt="Rizal's birthplace in Calamba, Laguna"
     >
       <p>
-        José Protacio Rizal Mercado y Alonzo Realonda was born on June 19, 1861 in Calamba, Laguna, Philippines. He was
-        the seventh of eleven children born to Francisco Mercado Rizal and Teodora Alonso Realonda, both belonging to
-        prominent families of mixed Filipino, Chinese, and Spanish ancestry.
+        José Protacio Rizal Mercado y Alonzo Realonda entered the world on June 19, 1861, in Calamba, Laguna, the Philippines—a humble beginning that would soon produce one of history's greatest patriots. He was the seventh of eleven children born to Francisco Mercado Rizal and Teodora Alonso Realonda, two prominent figures from influential families of Filipino, Chinese, and Spanish heritage.
       </p>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 my-8">
@@ -47,11 +45,11 @@ export default function EarlyLifePage() {
         justice.
       </p>
 
-      <div className="bg-[#ece5d8] border-l-4 border-[#a67c52] p-6 my-8">
-        <p className="font-serif italic text-lg">
+      <div className="bg-[#e6f0ff] border-l-4 border-[#003bbf] p-6 my-8">
+        <p className="font-serif italic text-lg text-[#003bbf]">
           "The memory of my town, my childhood, and my family will always be the most beautiful part of my life."
         </p>
-        <p className="text-sm text-[#7d6b56] mt-2">— José Rizal</p>
+        <p className="text-sm text-[#003bbf] font-semibold mt-2">— José Rizal</p>
       </div>
 
       <p>

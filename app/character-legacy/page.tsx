@@ -10,11 +10,11 @@ export default function CharacterLegacyPage() {
         in a complex individual whose strengths and weaknesses made him profoundly human yet undeniably heroic.
       </p>
 
-      <h2 className="text-2xl font-serif font-bold text-[#2c2416] mt-8 mb-4">Strengths and Virtues</h2>
+      <h2 className="text-2xl font-serif font-bold text-[#003bbf] mt-8 mb-4">Strengths and Virtues</h2>
 
       <div className="space-y-4">
-        <div className="bg-[#ece5d8] rounded-lg p-6">
-          <h3 className="font-serif font-bold text-lg text-[#2c2416] mb-2">Intellectual Brilliance</h3>
+        <div className="bg-[#e6f0ff] rounded-lg p-6 border-l-4 border-[#003bbf]">
+          <h3 className="font-serif font-bold text-lg text-[#003bbf] mb-2">Intellectual Brilliance</h3>
           <p>
             Rizal was a polymath who mastered 22 languages, excelled in medicine, literature, art, and science. His
             intellectual capacity allowed him to engage with the greatest minds of his time and to articulate the
@@ -22,8 +22,8 @@ export default function CharacterLegacyPage() {
           </p>
         </div>
 
-        <div className="bg-[#ece5d8] rounded-lg p-6">
-          <h3 className="font-serif font-bold text-lg text-[#2c2416] mb-2">Moral Courage</h3>
+        <div className="bg-[#ffe6e6] rounded-lg p-6 border-l-4 border-[#ce1126]">
+          <h3 className="font-serif font-bold text-lg text-[#ce1126] mb-2">Moral Courage</h3>
           <p>
             Despite knowing the risks, Rizal never wavered in his criticism of colonial abuses. He chose truth over
             safety, principle over comfort. His willingness to die for his beliefs demonstrated extraordinary moral
@@ -31,8 +31,8 @@ export default function CharacterLegacyPage() {
           </p>
         </div>
 
-        <div className="bg-[#ece5d8] rounded-lg p-6">
-          <h3 className="font-serif font-bold text-lg text-[#2c2416] mb-2">Selfless Patriotism</h3>
+        <div className="bg-[#fffff0] rounded-lg p-6 border-l-4 border-[#fcd116]">
+          <h3 className="font-serif font-bold text-lg text-[#1a1a1a] mb-2">Selfless Patriotism</h3>
           <p>
             Rizal dedicated his life to the welfare of his country and people. He could have lived comfortably in
             Europe, but he chose to return to the Philippines and face persecution. His patriotism was not abstract—it
@@ -40,8 +40,8 @@ export default function CharacterLegacyPage() {
           </p>
         </div>
 
-        <div className="bg-[#ece5d8] rounded-lg p-6">
-          <h3 className="font-serif font-bold text-lg text-[#2c2416] mb-2">Discipline and Work Ethic</h3>
+        <div className="bg-[#e6f0ff] rounded-lg p-6 border-l-4 border-[#003bbf]">
+          <h3 className="font-serif font-bold text-lg text-[#003bbf] mb-2">Discipline and Work Ethic</h3>
           <p>
             Rizal's accomplishments were the result of extraordinary discipline. He maintained rigorous study habits,
             managed his time efficiently, and pursued excellence in everything he did. His productivity during his exile
@@ -49,8 +49,8 @@ export default function CharacterLegacyPage() {
           </p>
         </div>
 
-        <div className="bg-[#ece5d8] rounded-lg p-6">
-          <h3 className="font-serif font-bold text-lg text-[#2c2416] mb-2">Compassion and Humility</h3>
+        <div className="bg-[#ffe6e6] rounded-lg p-6 border-l-4 border-[#ce1126]">
+          <h3 className="font-serif font-bold text-lg text-[#ce1126] mb-2">Compassion and Humility</h3>
           <p>
             Despite his brilliance, Rizal remained humble and compassionate. He treated patients regardless of their
             ability to pay, taught children for free, and showed kindness to all. He never used his intellect to
@@ -59,7 +59,7 @@ export default function CharacterLegacyPage() {
         </div>
       </div>
 
-      <h2 className="text-2xl font-serif font-bold text-[#2c2416] mt-8 mb-4">Weaknesses and Limitations</h2>
+      <h2 className="text-2xl font-serif font-bold text-[#ce1126] mt-8 mb-4">Weaknesses and Limitations</h2>
 
       <div className="space-y-4">
         <div className="bg-white border border-[#dbd0ba] rounded-lg p-6">
@@ -97,7 +97,7 @@ export default function CharacterLegacyPage() {
         </p>
       </div>
 
-      <h2 className="text-2xl font-serif font-bold text-[#2c2416] mt-8 mb-4">Enduring Legacy</h2>
+      <h2 className="text-2xl font-serif font-bold text-[#003bbf] mt-8 mb-4">Enduring Legacy</h2>
 
       <p>
         Despite his shortcomings, Rizal's legacy is immense and enduring. His writings awakened Filipino national
@@ -136,7 +136,7 @@ export default function CharacterLegacyPage() {
         </div>
       </div>
 
-      <h2 className="text-2xl font-serif font-bold text-[#2c2416] mt-8 mb-4">Lessons for Today</h2>
+      <h2 className="text-2xl font-serif font-bold text-[#ce1126] mt-8 mb-4">Lessons for Today</h2>
 
       <p>
         Rizal's legacy extends beyond his role in Philippine independence. He demonstrated that the pen is indeed
@@ -152,11 +152,11 @@ export default function CharacterLegacyPage() {
         peaceful movements for social justice worldwide.
       </p>
 
-      <div className="bg-[#ece5d8] border-l-4 border-[#a67c52] p-6 my-8">
-        <p className="font-serif italic text-lg mb-4">
+      <div className="bg-[#fffff0] border-l-4 border-[#fcd116] p-6 my-8">
+        <p className="font-serif italic text-lg mb-4 text-[#1a1a1a]">
           "He who does not know how to look back at where he came from will never get to his destination."
         </p>
-        <p className="text-sm text-[#7d6b56]">— José Rizal</p>
+        <p className="text-sm text-[#1a1a1a] font-semibold">— José Rizal</p>
       </div>
 
       <p>
