@@ -13,45 +13,45 @@ export default function CharacterLegacyPage() {
       <h2 className="text-2xl font-serif font-bold text-[#2c2416] mt-8 mb-4">Strengths and Virtues</h2>
 
       <div className="space-y-4">
-        <div className="bg-[#ece5d8] rounded-lg p-6">
-          <h3 className="font-serif font-bold text-lg text-[#2c2416] mb-2">Intellectual Brilliance</h3>
-          <p>
+        <div className="bg-gradient-to-br from-[#e8f0ff] to-white rounded-lg p-6 border-l-4 border-[#003087]">
+          <h3 className="font-serif font-bold text-lg text-[#003087] mb-2">Intellectual Brilliance</h3>
+          <p className="text-[#003087]">
             Rizal was a polymath who mastered 22 languages, excelled in medicine, literature, art, and science. His
             intellectual capacity allowed him to engage with the greatest minds of his time and to articulate the
             Filipino cause with eloquence and sophistication.
           </p>
         </div>
 
-        <div className="bg-[#ece5d8] rounded-lg p-6">
-          <h3 className="font-serif font-bold text-lg text-[#2c2416] mb-2">Moral Courage</h3>
-          <p>
+        <div className="bg-gradient-to-br from-[#e8f0ff] to-white rounded-lg p-6 border-l-4 border-[#CE1126]">
+          <h3 className="font-serif font-bold text-lg text-[#CE1126] mb-2">Moral Courage</h3>
+          <p className="text-[#003087]">
             Despite knowing the risks, Rizal never wavered in his criticism of colonial abuses. He chose truth over
             safety, principle over comfort. His willingness to die for his beliefs demonstrated extraordinary moral
             courage.
           </p>
         </div>
 
-        <div className="bg-[#ece5d8] rounded-lg p-6">
-          <h3 className="font-serif font-bold text-lg text-[#2c2416] mb-2">Selfless Patriotism</h3>
-          <p>
+        <div className="bg-gradient-to-br from-[#fffef5] to-white rounded-lg p-6 border-l-4 border-[#FCD116]">
+          <h3 className="font-serif font-bold text-lg text-[#003087] mb-2">Selfless Patriotism</h3>
+          <p className="text-[#003087]">
             Rizal dedicated his life to the welfare of his country and people. He could have lived comfortably in
             Europe, but he chose to return to the Philippines and face persecution. His patriotism was not abstract—it
             manifested in concrete service to his community.
           </p>
         </div>
 
-        <div className="bg-[#ece5d8] rounded-lg p-6">
-          <h3 className="font-serif font-bold text-lg text-[#2c2416] mb-2">Discipline and Work Ethic</h3>
-          <p>
-            Rizal's accomplishments were the result of extraordinary discipline. He maintained rigorous study habits,
+        <div className="bg-gradient-to-br from-[#e8f0ff] to-white rounded-lg p-6 border-l-4 border-[#003087]">
+          <h3 className="font-serif font-bold text-lg text-[#003087] mb-2">Discipline and Work Ethic</h3>
+          <p className="text-[#003087]">
+            Rizal&apos;s accomplishments were the result of extraordinary discipline. He maintained rigorous study habits,
             managed his time efficiently, and pursued excellence in everything he did. His productivity during his exile
             in Dapitan exemplified his work ethic.
           </p>
         </div>
 
-        <div className="bg-[#ece5d8] rounded-lg p-6">
-          <h3 className="font-serif font-bold text-lg text-[#2c2416] mb-2">Compassion and Humility</h3>
-          <p>
+        <div className="bg-gradient-to-br from-[#e8f0ff] to-white rounded-lg p-6 border-l-4 border-[#CE1126]">
+          <h3 className="font-serif font-bold text-lg text-[#CE1126] mb-2">Compassion and Humility</h3>
+          <p className="text-[#003087]">
             Despite his brilliance, Rizal remained humble and compassionate. He treated patients regardless of their
             ability to pay, taught children for free, and showed kindness to all. He never used his intellect to
             belittle others.
@@ -59,30 +59,30 @@ export default function CharacterLegacyPage() {
         </div>
       </div>
 
-      <h2 className="text-2xl font-serif font-bold text-[#2c2416] mt-8 mb-4">Weaknesses and Limitations</h2>
+      <h2 className="text-2xl font-serif font-bold text-[#003087] border-b-2 border-[#FCD116] pb-2 mt-8 mb-4">Weaknesses and Limitations</h2>
 
       <div className="space-y-4">
-        <div className="bg-white border border-[#dbd0ba] rounded-lg p-6">
-          <h3 className="font-serif font-bold text-lg text-[#2c2416] mb-2">Idealism Over Pragmatism</h3>
-          <p>
-            Rizal's belief in peaceful reform through education and enlightenment, while noble, may have been overly
-            idealistic. He underestimated the Spanish government's unwillingness to grant meaningful reforms and the
+        <div className="bg-white border-2 border-[#FCD116] rounded-lg p-6">
+          <h3 className="font-serif font-bold text-lg text-[#003087] mb-2">Idealism Over Pragmatism</h3>
+          <p className="text-[#003087]">
+            Rizal&apos;s belief in peaceful reform through education and enlightenment, while noble, may have been overly
+            idealistic. He underestimated the Spanish government&apos;s unwillingness to grant meaningful reforms and the
             depth of Filipino frustration that would lead to armed revolution.
           </p>
         </div>
 
-        <div className="bg-white border border-[#dbd0ba] rounded-lg p-6">
-          <h3 className="font-serif font-bold text-lg text-[#2c2416] mb-2">Hesitance Toward Revolution</h3>
-          <p>
-            Rizal's opposition to armed revolution, while based on genuine concern for Filipino lives, put him at odds
+        <div className="bg-white border-2 border-[#FCD116] rounded-lg p-6">
+          <h3 className="font-serif font-bold text-lg text-[#003087] mb-2">Hesitance Toward Revolution</h3>
+          <p className="text-[#003087]">
+            Rizal&apos;s opposition to armed revolution, while based on genuine concern for Filipino lives, put him at odds
             with more radical reformists. Some criticized him for being too cautious, though history has shown that his
             concerns about premature revolt were not unfounded.
           </p>
         </div>
 
-        <div className="bg-white border border-[#dbd0ba] rounded-lg p-6">
-          <h3 className="font-serif font-bold text-lg text-[#2c2416] mb-2">Elitism</h3>
-          <p>
+        <div className="bg-white border-2 border-[#FCD116] rounded-lg p-6">
+          <h3 className="font-serif font-bold text-lg text-[#003087] mb-2">Elitism</h3>
+          <p className="text-[#003087]">
             As a member of the educated elite, Rizal sometimes displayed attitudes that reflected his class background.
             His emphasis on education and enlightenment, while important, may have overlooked the immediate material
             needs and grievances of the masses.
@@ -152,11 +152,11 @@ export default function CharacterLegacyPage() {
         peaceful movements for social justice worldwide.
       </p>
 
-      <div className="bg-[#ece5d8] border-l-4 border-[#a67c52] p-6 my-8">
-        <p className="font-serif italic text-lg mb-4">
+      <div className="bg-gradient-to-r from-[#e8f0ff] to-[#fffef5] border-l-4 border-[#CE1126] p-6 my-8">
+        <p className="font-serif italic text-lg mb-4 text-[#003087]">
           "He who does not know how to look back at where he came from will never get to his destination."
         </p>
-        <p className="text-sm text-[#7d6b56]">— José Rizal</p>
+        <p className="text-sm text-[#003087] font-semibold">— José Rizal</p>
       </div>
 
       <p>

@@ -18,8 +18,8 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className="scroll-smooth">
-      <body className={`font-sans ${GeistSans.variable} ${GeistMono.variable} antialiased`}>
+    <html lang="en" className="scroll-smooth bg-white">
+      <body className={`font-sans ${GeistSans.variable} ${GeistMono.variable} antialiased bg-white`}>
         <Suspense fallback={null}>{children}</Suspense>
         <Analytics />
       </body>
